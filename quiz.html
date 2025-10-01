@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quizzer Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #e59595;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .question {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .options {
+      margin-left: 50px;
+    }
+
+    .options input {
+      margin-right:10px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background-color: #007BFF;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #aa0707;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>QUIZ 1</h1>
+
+
+    <div class="question">
+      <label>1. What are the main brain of the computer?</label>
+      <input type="text" name="q1">
+    </div>
+
+
+    <div class="question">
+      <label>2. What are Hardware and Software?</label>
+      <input type="text" name="q2">
+    </div>
+
+
+    <div class="question">
+      <label>3. What is CPU,in your own understanding?</label>
+      <input type="text" name="q3">
+    </div>
+
+
+    <div class="question">
+      <label>4. What is operating system(OS)?</label>
+      <input type="text" name="q4">
+    </div>
+
+
+     <hr>
+    <div class="question">
+      <label>5. What does the term “RAM” stand for in computer systems?</label>
+      <div class="options">
+        <input type="radio" name="q5" value="Read Access Memory">Read Access Memory<br>
+        <input type="radio" name="q5" value="Random Access Memory">Random Access Memory<br>
+        <input type="radio" name="q5" value="Reliable Access Memory">Reliable Access Memory<br>
+        <input type="radio" name="q5" value="Run Access Memory">Run Access Memory<br>
+      </div>
+    </div>
+
+
+    <div class="question">
+      <label>6.Which of the following is an example of an input device?</label>
+      <div class="options">
+        <input type="radio" name="q6" value="Monitor">Monitor<br>
+        <input type="radio" name="q6" value="Keyboard">Keyboard<br>
+        <input type="radio" name="q6" value="Printer">Printer<br>
+        <input type="radio" name="q6" value="Speaker">Speaker<br>
+      </div>
+    </div>
+
+
+    <div class="question">
+      <label>7.What does “URL” stand for in the context of web browsing?</label>
+      <div class="options">
+        <input type="radio" name="q7" value="Uniform Resource Locator">Uniform Resource Locator<br>
+        <input type="radio" name="q7" value="Universal Resource Locator">Universal Resource Locator<br>
+        <input type="radio" name="q7" value="Universal Resource Link">Universal Resource Link<br>
+        <input type="radio" name="q7" value="Uniform Retrieval Link">Uniform Retrieval Link<br>
+      </div>
+    </div>
+
+
+  <hr>
+    <div class="question">
+      <label>8. Select all prime numbers:</label>
+      <div class="options">
+        <input type="checkbox" name="q8" value="2">2<br>
+        <input type="checkbox" name="q8" value="4">4<br>
+        <input type="checkbox" name="q8" value="5">5<br>
+        <input type="checkbox" name="q8" value="9">9
+      </div>
+    </div>
+
+
+    <div class="question">
+      <label>9. Which of the following are programming languages?</label>
+      <div class="options">
+        <input type="checkbox" name="q9" value="Python">Python<br>
+        <input type="checkbox" name="q9" value="HTML">HTML<br>
+        <input type="checkbox" name="q9" value="CSS">CSS<br>
+        <input type="checkbox" name="q9" value="Excel">Excel
+      </div>
+    </div>
+
+
+    <div class="question">
+      <label>10.What are your favorite animal?</label>
+      <div class="options">
+        <input type="checkbox" name="q10" value="Dolphin">Dolphin<br>
+        <input type="checkbox" name="q10" value="Dog">Dog<br>
+        <input type="checkbox" name="q10" value="Cat">Cat<br>
+        <input type="checkbox" name="q10" value="Chicken">Chicken<br>
+  <br>
+        <button type="button">Submit</button>
+    </div>
+</div>
+</body>
+</html>
+    
